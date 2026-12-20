@@ -1,0 +1,16 @@
+{
+  "manifest_version": 3,
+  "name": "Upwork Leads Scraper",
+  "version": "1.0.0",
+  "description": "Scan Upwork job tiles with existing websites, auto-paginate, and download JSON.",
+  "content_scripts": [
+    {
+      "matches": [
+        "https://www.upwork.com/nx/search/jobs*",
+        "https://www.upwork.com/nx/find-work*"
+      ],
+      "js": ["content.js"],
+      "run_at": "document_idle"
+    }
+  ]
+}
