@@ -4,11 +4,11 @@
 <img src="upwork-tool.png" width="200" height="200" />
 </div>
 
-**Backend API -**
+**Backend API (POST Method) - https://upwork-lead-scraper.onrender.com/save-data**
 
-**Dashboard -**
+**Dashboard - https://upwork-lead-scraper.onrender.com**
 
-**Saved Data -**
+**Saved Data - https://upwork-lead-scraper.onrender.com/data.json**
 
 **A lightweight, responsive browser extension content script (`content.js`) that scans Upwork job listings, extracts jobs referencing existing external websites with zero prior proposal/interview activity, supports automated multi-page pagination, and exports leads to JSON or a local dashboard API.**
 

@@ -382,7 +382,7 @@ function formatServiceDetails(raw) {
        ============================================ */
 async function loadData() {
   try {
-    const url = "http://localhost:3000/data.json";
+    const url = "https://upwork-lead-scraper.onrender.com/data.json"; //"http://localhost:3000/data.json";
     const response = await fetch(url, {
       cache: "no-store",
     });

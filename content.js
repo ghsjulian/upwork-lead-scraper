@@ -26,7 +26,7 @@
   const SETTINGS_KEY = "upwork_scraper_settings_v3";
 
   const DEFAULT_SETTINGS = {
-    apiUrl: "http://localhost:3000",
+    apiUrl: "https://upwork-lead-scraper.onrender.com", //"http://localhost:3000",
     maxPages: 30,
     autoScanOnLoad: true,
     skipWithActivity: true,

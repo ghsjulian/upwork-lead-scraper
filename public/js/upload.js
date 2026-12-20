@@ -37,7 +37,8 @@ document.addEventListener("click", (e) => {
       const rawText = await file.text();
       const parsedData = JSON.parse(rawText);
 
-      const api = "http://localhost:3000/save-data";
+      //const api = "http://localhost:3000/save-data";
+      const api = "https://upwork-lead-scraper.onrender.com/save-data";
       fileUploadBtn.textContent = "Processing...";
       const response = await fetch(api, {
         method: "POST",
