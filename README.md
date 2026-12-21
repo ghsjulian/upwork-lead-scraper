@@ -21,7 +21,7 @@
   - Compact flex-wrap control bar on desktop.
   - Clean 2-column grid anchored neatly to the bottom on mobile (`max-width: 640px`) with `env(safe-area-inset-bottom)` support for notched phones.
 - **Background-Safe Open/Hide Toggle:** Clicking the animated floating cog button smoothly hides or reveals the panel using CSS transitions without removing it from the DOM—so background scanning and auto-pagination keep running uninterrupted. Your open/closed state persists in `sessionStorage`.
-- **Animated Toggle Button:** Rotates smoothly on hover and toggle, spins continuously when Auto Pages is active, and displays a pulsing amber status dot while running in the background.
+- **Animated Toggle Button:** Rotates smoothly on hover and toggle, spins continuously when Auto Pages is active, and displays a pulsing amber status dot while running in the background
 - **Export & Dashboard Sync:** Download scraped leads as `upwork-leads.json` or `POST` them directly to a local backend (`http://localhost:3000/save-data`).
 - **Deduplication & Persistence:** Stores unique leads in `localStorage` (`upwork_website_jobs_v3`) and tracks pagination state in `sessionStorage` (`upwork_auto_paginate_v3`).
 
